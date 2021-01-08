@@ -19,5 +19,5 @@
 4. Edit build-lite.sh to point the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi. 
 5. Build the tpc-lite-hmm image
 >
-> `./build-lite.sh tpc-lite-hmm`
+> `./build-lite.sh tpc-lite-hmm`.
 >
