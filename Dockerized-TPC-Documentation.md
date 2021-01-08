@@ -1,9 +1,8 @@
-Welcome to the Dockerized-TPC wiki!
 
-This Wiki is a documentation on how to build a dockerized TPC site.
 
-1. Build Images
-
+# Building Images
+## Building ubuntu-tpc-hmm
+1) Clone the [libtpc](https://github.com/TextpressoDevelopers/libtpc) repository
 
 
 
