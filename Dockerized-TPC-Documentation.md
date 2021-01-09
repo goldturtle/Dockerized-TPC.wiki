@@ -21,7 +21,14 @@
 > `./build-lite.sh tpc-lite-hmm .`
 >
 
-## Build a site
-#### Start a tpc-full-hmm instance
-#### Build software, start postgres, populate database
-#### Run pipeline
+## Build a Site
+#### Start a tpc-full-hmm Instance
+1) Enter the docker-tpc-hmm directory
+2) Edit run_tpc_full.sh to point to the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi.
+3) Start the instance by typing
+>
+> ./run_tpc_full.sh \<data directory\> \<port for website\> \<port for api\>
+> 
+
+#### Build Software, Start Postgres, Populate Database
+#### Run Pipeline
