@@ -9,7 +9,7 @@
 > `docker build --no-cache -t ubuntu-tpc-hmm .`
 >
 
-## Build tpc-full-hmm and tpc-lite
+## Build tpc-full-hmm and tpc-lite-hmm
 1. Clone the [docker-tpc-hmm](http://home.goldturtle.org:8980/goldturtle/docker-tpc-hmm) repository.
 2. Clone the [textpressocentral](https://github.com/TextpressoDevelopers/textpressocentral), [tpctools](https://github.com/TextpressoDevelopers/tpctools) and [textpressoapi](https://github.com/TextpressoDevelopers/textpressoapi) repositories. For all three repositories, switch to branch hmm.
 3. Entering the docker-tpc-hmm directory, build the tpc-full-hmm image.
