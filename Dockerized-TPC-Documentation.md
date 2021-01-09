@@ -16,7 +16,7 @@
 >
 > `docker build -f Dockerfile-full -t tpc-hmm-full .`
 >
-4. Edit build-lite.sh to point the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi. 
+4. Edit build-lite.sh to point to the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi. 
 5. Build the tpc-lite-hmm image
 >
 > `./build-lite.sh tpc-lite-hmm`.
