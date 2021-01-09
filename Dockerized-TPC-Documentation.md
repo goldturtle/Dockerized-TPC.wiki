@@ -6,7 +6,7 @@
 2. Change to the branch hmm.
 3. Build the image
 > 
-> `docker build --no-cache -t ubuntu-tpc-hmm`.
+> `docker build --no-cache -t ubuntu-tpc-hmm .`
 >
 
 ## Build tpc-full-hmm and tpc-lite
@@ -14,7 +14,7 @@
 2. Clone the [textpressocentral](https://github.com/TextpressoDevelopers/textpressocentral), [tpctools](https://github.com/TextpressoDevelopers/tpctools) and [textpressoapi](https://github.com/TextpressoDevelopers/textpressoapi) repositories. For all three repositories, switch to branch hmm.
 3. Build the tpc-full-hmm image.
 >
-> `docker build -f Dockerfile-full -t tpc-hmm-full`.
+> `docker build -f Dockerfile-full -t tpc-hmm-full .`
 >
 4. Edit build-lite.sh to point the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi. 
 5. Build the tpc-lite-hmm image
