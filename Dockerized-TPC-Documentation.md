@@ -16,19 +16,32 @@
 > `docker build -f Dockerfile-full -t tpc-hmm-full .`
 >
 4. Edit build-lite.sh to point to the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi. 
-5. Build the tpc-lite-hmm image
+5. Build the tpc-lite-hmm image.
 >
 > `./build-lite.sh tpc-lite-hmm .`
 >
 
 ## Build a Site
 #### Start a tpc-full-hmm Instance
-1) Enter the docker-tpc-hmm directory
+1) Enter the docker-tpc-hmm directory.
 2) Edit run_tpc_full.sh to point to the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi.
 3) Start the instance by typing
 >
-> ./run_tpc_full.sh \<data directory\> \<port for website\> \<port for api\>
+> `./run_tpc_full.sh <data directory> <port for website> <port for api>`
 > 
 
-#### Build Software, Start Postgres, Populate Database
+#### Build and Install Software, Start Postgres and Load www-data Database, Populate Database with Obofiles
+1) Build and install the software by running:
+>
+> `/root/run.sh -t`
+>
+2) Make sure that the file \<data directory\>/postgres/www-data.tar.gz is present. Then start Postgres and load www-data database by running:
+>
+> `/root/run.sh -p`
+>
+3) Make sure obofiles exist in \<data directory\>/obofilesobofiles4production/ and \<data directory\>/oboheaderfiles/. Then populate database by running:
+>
+> `/root/run.sh -l`
+>
+
 #### Run Pipeline
