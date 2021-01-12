@@ -26,12 +26,14 @@
 1) Enter the docker-tpc-hmm directory.
 2) Edit run_tpc_full.sh to point to the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi.
 3) Start the instance by typing
->
+> 
 > `./run_tpc_full.sh <data directory> <port for website> <port for api>`
 > 
 
 #### Build and Install Software, Start Postgres and Load www-data Database, Populate Database with Obofiles
 1) Build and install the software by running:
+>
+> `sudo su`
 >
 > `/root/run.sh -t`
 >
@@ -45,3 +47,13 @@
 >
 
 #### Run Pipeline
+1) Download _C. elegans_ PDFs.
+2) Download NXMLs from PMCOA.
+3) Convert PDFS to tpcas-1 files.
+4) Convert NXMLs to tpcas-1 files.
+5) Add images from PMCOA to tpcas-1 files.
+6) Perform lexical markup of tpcas-1 files, resulting in tpcas-2 files.
+7) Get bibliographical information for PMCOA corpus.
+8) Get bibliographical information for _C. elegans_ corpus.
+9) Perform some conversion of images extracted from PDF files.
+10) Index tpcas-2 files.
