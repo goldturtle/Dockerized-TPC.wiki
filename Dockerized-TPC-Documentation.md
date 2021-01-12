@@ -37,22 +37,30 @@
 >
 > `/root/run.sh -t`
 >
-2) Make sure that the file \<data directory\>/postgres/www-data.tar.gz is present. Then start Postgres and load www-data database by running:
+2) Make sure that the file `/data/textpresso/postgres/www-data.tar.gz` is present. Then start Postgres and load www-data database by running:
 >
 > `/root/run.sh -p`
 >
-3) Make sure obofiles exist in \<data directory\>/obofilesobofiles4production/ and \<data directory\>/oboheaderfiles/. Then populate database by running:
+3) Make sure obofiles exist in `/data/textpresso/obofilesobofiles4production/` and `/data/textpresso/oboheaderfiles/`. Then populate database by running:
 >
 > `/root/run.sh -l`
 >
 
 #### Run Pipeline
-1) Download _C. elegans_ PDFs.
-2) Download NXMLs from PMCOA.
-3) Convert PDFS to tpcas-1 files.
-4) Convert NXMLs to tpcas-1 files.
+1) Download _C. elegans_ PDFs: Make sure that `/data/textpresso/raw_files` and `/data/textpresso/tmp`exist and type
+>
+> `01down01downloadpdfs.sh &>/data/textpresso/tmp/01.out`.
+>
+
+2) Download NXMLs from PMCOA: Make sure that `/data/textpresso/raw_files` and `/data/textpresso/raw_files` exist and type
+>
+> `02downloadxmls.sh &>/data/textpresso/tmp/02.out`.
+>
+
+3) Convert PDFS to tpcas-1 files. repeat script!
+4) Convert NXMLs to tpcas-1 files. repeat script!
 5) Add images from PMCOA to tpcas-1 files.
-6) Perform lexical markup of tpcas-1 files, resulting in tpcas-2 files.
+6) Perform lexical markup of tpcas-1 files, resulting in tpcas-2 files. repeat script?
 7) Get bibliographical information for PMCOA corpus.
 8) Get bibliographical information for _C. elegans_ corpus.
 9) Perform some conversion of images extracted from PDF files.
