@@ -49,7 +49,7 @@
 #### Run Pipeline
 1) Download _C. elegans_ PDFs: Make sure that `/data/textpresso/raw_files` and `/data/textpresso/tmp`exist and type
 >
-> `01down01downloadpdfs.sh &>/data/textpresso/tmp/01.out`.
+> `01downloadpdfs.sh &>/data/textpresso/tmp/01.out`.
 >
 
 2) Download NXMLs from PMCOA: Make sure that `/data/textpresso/raw_files` and `/data/textpresso/raw_files` exist and type
