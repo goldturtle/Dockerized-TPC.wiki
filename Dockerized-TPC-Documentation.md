@@ -67,3 +67,10 @@
 10) Index tpcas-2 files.
 
 #### Run NN Classifiers
+
+
+1) rsync -av --exclude 'images' ../../../tpcas-1/C.\ elegans
+2) 02createcelegansdocvectors.sh
+3) 03makelist.sh 
+4) 04classify.sh 
+5) makehtmls.sh predictions results
