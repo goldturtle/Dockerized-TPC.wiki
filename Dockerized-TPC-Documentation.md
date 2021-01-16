@@ -74,3 +74,8 @@
 3) 03makelist.sh 
 4) 04classify.sh 
 5) makehtmls.sh predictions results
+
+#### Rsync with textpressocentral.org
+
+1) rsync -av --delete-after celeganstpc/ textpressocentral.org:/data/celeganstpc/
+
