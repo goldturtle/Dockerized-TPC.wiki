@@ -57,9 +57,25 @@
 > `02downloadxmls.sh &>/data/textpresso/tmp/02.out`.
 >
 
-3) Convert PDFS to tpcas-1 files. repeat script!
-4) Convert NXMLs to tpcas-1 files. repeat script!
-5) Add images from PMCOA to tpcas-1 files.
+3) Convert PDFs to tpcas-1 files:
+>
+> `03pdf2cas.sh &>/data/textpresso/tmp/03.out`.
+>
+
+Because of the way batch jobs are runs, and as faulty PDFs might cause a segmentation fault that cannot be caught, this step needs to be repeated until no more NXMLs are converted.
+
+4) Convert NXMLs to tpcas-1 files:
+>
+> `04xml2cas.sh &>/data/textpresso/tmp/04.out`.
+>
+
+Because of the way batch jobs are runs, and as faulty NXMLs might cause a segmentation fault that cannot be caught, this step needs to be repeated until no more NXMLs are converted.
+
+5) Add images from PMCOA to tpcas-1 files:
+>
+> `05addimages2cas1.sh &>/data/textpresso/tmp/05.out`.
+>
+
 6) Perform lexical markup of tpcas-1 files, resulting in tpcas-2 files. repeat script?
 7) Get bibliographical information for PMCOA corpus.
 8) Get bibliographical information for _C. elegans_ corpus.
