@@ -76,7 +76,13 @@ Because of the way batch jobs are runs, and as faulty NXMLs might cause a segmen
 > `05addimages2cas1.sh &>/data/textpresso/tmp/05.out`.
 >
 
-6) Perform lexical markup of tpcas-1 files, resulting in tpcas-2 files. repeat script?
+6) Perform lexical markup of tpcas-1 files, resulting in tpcas-2 files:
+>
+> `07cas1tocas2.sh &>/data/textpresso/tmp/07.out`.
+>
+
+repeat script?
+
 7) Get bibliographical information for PMCOA corpus.
 8) Get bibliographical information for _C. elegans_ corpus.
 9) Perform some conversion of images extracted from PDF files.
