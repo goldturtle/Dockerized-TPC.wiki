@@ -96,7 +96,7 @@ repeat script?
 
 9) Perform conversion of images extracted from PDF files:
 >
-> `11invertimages.sh &>/data/textpresso/tmp/10.out`.
+> `11invertimages.sh &>/data/textpresso/tmp/11.out`.
 >
 
 10) Index tpcas-2 files.
