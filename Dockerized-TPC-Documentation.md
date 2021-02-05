@@ -88,14 +88,21 @@ repeat script?
 > `09getpmcoabib.sh &>/data/textpresso/tmp/09.out`.
 >
 
-8) Get bibliographical information for _C. elegans_ corpus.
+8) Get bibliographical information for _C. elegans_ corpus:
 >
 > `10getcelegansbib.sh &>/data/textpresso/tmp/10.out`.
 >
 
 
-9) Perform some conversion of images extracted from PDF files.
+9) Perform conversion of images extracted from PDF files:
+>
+> `11invertimages.sh &>/data/textpresso/tmp/10.out`.
+>
+
 10) Index tpcas-2 files.
+>
+>
+>
 
 #### Run NN Classifiers
 
