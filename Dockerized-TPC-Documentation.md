@@ -81,7 +81,7 @@ Because of the way batch jobs are runs, and as faulty NXMLs might cause a segmen
 > `07cas1tocas2.sh &>/data/textpresso/tmp/07.out`.
 >
 
-repeat script?
+Check for completeness by comparing tpcas-1 and tpcas-2 files.
 
 7) Get bibliographical information for PMCOA corpus:
 > 
@@ -101,8 +101,10 @@ repeat script?
 
 10) Index tpcas-2 files.
 >
+> `12index.sh &>tmp/12.out`.
 >
->
+
+Check for segmentation faults. If they occur, remove tpcas-2 files that cause them.
 
 #### Run NN Classifiers
 
