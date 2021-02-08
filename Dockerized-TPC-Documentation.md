@@ -106,33 +106,39 @@ Check for completeness by comparing tpcas-1 and tpcas-2 files.
 
 Check for segmentation faults. If they occur, remove tpcas-2 files that cause them.
 
-#### Start web services
+#### Start Web Services
 >
 > `/root/run.sh -w`.
 >
 
-## Build NN Classifier models
+## Build NN Classifier Models
 This step only has to be done once. Reuse the models until they are out of date.
 
-#### Compile and install tpneuralnet
+#### Compile and Install tpneuralnet
 > `cd /data/textpresso/tpneuralnets/`.
 >
 > `mkdir build && cd build`.
 >
-> `cmake -DCMAKE_BUILD_TYPE=release ..`.
+> `cmake -DCMAKE_BUILD_TYPE=Release ..`.
 >
-> `make && make install`.
+> `make -j 8 && make install`.
 
-#### Compile and install wordembeddings
-> `cd /data/textpresso/tpneuralnets/`.
+#### Compile and Install wordembeddings
+> `cd /data/textpresso/wordembeddings/`.
 >
 > `mkdir build && cd build`.
 >
-> `cmake -DCMAKE_BUILD_TYPE=release ..`.
+> `cmake -DCMAKE_BUILD_TYPE=Release ..`.
 >
-> `make && make install`.
+> `make -j 8 && make install`.
 
-#### Run NN Classifiers
+#### Compute Word Vectors
+>`mkdir -p /data/textpresso/classifiers/nn200/tpcas-1/`.
+>
+>`rsync -av --exclude 'images' /data/textpresso/tpcas-1/C.\ elegans /data/textpresso/classifiers/nn200/tpcas-1/.`.
+>
+
+## Run NN Classifiers
 
 
 1) rsync -av --exclude 'images' ../../../tpcas-1/C.\ elegans
