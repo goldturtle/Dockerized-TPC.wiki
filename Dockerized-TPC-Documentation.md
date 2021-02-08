@@ -5,7 +5,7 @@
 2. Entering the libtpc directory, Change to the branch hmm.
 3. Build the image.
 > 
-> `docker build --no-cache -t ubuntu-tpc-hmm .`
+> `docker build --no-cache -t ubuntu-tpc-hmm .`.
 >
 
 #### Build tpc-full-hmm and tpc-lite-hmm
@@ -13,12 +13,12 @@
 2. Clone the [textpressocentral](https://github.com/TextpressoDevelopers/textpressocentral), [tpctools](https://github.com/TextpressoDevelopers/tpctools) and [textpressoapi](https://github.com/TextpressoDevelopers/textpressoapi) repositories. For all three repositories, switch to branch hmm.
 3. Entering the docker-tpc-hmm directory, build the tpc-full-hmm image.
 >
-> `docker build -f Dockerfile-full -t tpc-hmm-full .`
+> `docker build -f Dockerfile-full -t tpc-hmm-full .`.
 >
 4. Edit build-lite.sh to point to the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi. 
 5. Build the tpc-lite-hmm image.
 >
-> `./build-lite.sh tpc-lite-hmm .`
+> `./build-lite.sh tpc-lite-hmm .`.
 >
 
 ## Build a Site
@@ -27,23 +27,23 @@
 2) Edit run_tpc_full.sh to point to the correct directories for the cloned repositories textpressocentral, tpctool and textpressoapi.
 3) Start the instance by typing
 > 
-> `./run_tpc_full.sh <data directory> <port for website> <port for api>`
+> `./run_tpc_full.sh <data directory> <port for website> <port for api>`.
 > 
 
 #### Build and Install Software, Start Postgres and Load www-data Database, Populate Database with Obofiles
 1) Build and install the software by running:
 >
-> `sudo su`
+> `sudo su`.
 >
-> `/root/run.sh -t`
+> `/root/run.sh -t`.
 >
 2) Make sure that the file `/data/textpresso/postgres/www-data.tar.gz` is present. Then start Postgres and load www-data database by running:
 >
-> `/root/run.sh -p`
+> `/root/run.sh -p`.
 >
 3) Make sure obofiles exist in `/data/textpresso/obofilesobofiles4production/` and `/data/textpresso/oboheaderfiles/`. Then populate database by running:
 >
-> `/root/run.sh -l`
+> `/root/run.sh -l`.
 >
 
 #### Run Pipeline
@@ -105,6 +105,32 @@ Check for completeness by comparing tpcas-1 and tpcas-2 files.
 >
 
 Check for segmentation faults. If they occur, remove tpcas-2 files that cause them.
+
+#### Start web services
+>
+> `/root/run.sh -w`.
+>
+
+## Build NN Classifier models
+This step only has to be done once. Reuse the models until they are out of date.
+
+#### Compile and install tpneuralnet
+> `cd /data/textpresso/tpneuralnets/`.
+>
+> `mkdir build && cd build`.
+>
+> `cmake -DCMAKE_BUILD_TYPE=release ..`.
+>
+> `make && make install`.
+
+#### Compile and install wordembeddings
+> `cd /data/textpresso/tpneuralnets/`.
+>
+> `mkdir build && cd build`.
+>
+> `cmake -DCMAKE_BUILD_TYPE=release ..`.
+>
+> `make && make install`.
 
 #### Run NN Classifiers
 
