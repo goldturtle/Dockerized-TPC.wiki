@@ -141,7 +141,10 @@ This step only has to be done once. Reuse the models until they are out of date.
 >
 >`01computeceleganswordmodel.sh &>../../tmp/01computeceleganswordmodel.out`.
 
-
+#### Compute Document vectors
+>
+> `02createcelegansdocvectors.sh &>../../tmp/02createcelegansdocvectors.out`.
+>
 
 ## Run NN Classifiers
 
