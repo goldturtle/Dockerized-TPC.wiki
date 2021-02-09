@@ -133,13 +133,17 @@ This step only has to be done once. Reuse the models until they are out of date.
 > `make -j 8 && make install`.
 
 #### Compute Word Vectors
->`mkdir -p /data/textpresso/classifiers/nn200/tpcas-1/`.
+>`mkdir -p /data/textpresso/classifiers/nn/tpcas-1/`.
 >
->`rsync -av --exclude 'images' /data/textpresso/tpcas-1/C.\ elegans /data/textpresso/classifiers/nn200/tpcas-1/.`.
+> `cd /data/textpresso/classifiers/nn/`.
 >
+>`rsync -av --exclude 'images' /data/textpresso/tpcas-1/C.\ elegans tpcas-1/.`.
+>
+>`01computeceleganswordmodel.sh &> ../../tmp/01computeceleganswordmodel.out`.
+
+
 
 ## Run NN Classifiers
-
 
 1) rsync -av --exclude 'images' ../../../tpcas-1/C.\ elegans
 2) 02createcelegansdocvectors.sh
