@@ -139,7 +139,7 @@ This step only has to be done once. Reuse the models until they are out of date.
 >
 >`rsync -av --exclude 'images' /data/textpresso/tpcas-1/C.\ elegans tpcas-1/.`.
 >
->`01computeceleganswordmodel.sh &> ../../tmp/01computeceleganswordmodel.out`.
+>`01computeceleganswordmodel.sh &>../../tmp/01computeceleganswordmodel.out`.
 
 
 
