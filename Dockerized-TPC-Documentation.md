@@ -93,7 +93,6 @@ Check for completeness by comparing tpcas-1 and tpcas-2 files.
 > `10getcelegansbib.sh &>/data/textpresso/tmp/10.out`.
 >
 
-
 9) Perform conversion of images extracted from PDF files:
 >
 > `11invertimages.sh &>/data/textpresso/tmp/11.out`.
@@ -145,6 +144,10 @@ This step only has to be done once. Reuse the models until they are out of date.
 >
 > `02createcelegansdocvectors.sh &>../../tmp/02createcelegansdocvectors.out`.
 >
+
+#### Make Models
+1) Set positive and negative training sets
+2) Compute models
 
 ## Run NN Classifiers
 
