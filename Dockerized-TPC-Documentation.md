@@ -146,8 +146,39 @@ This step only has to be done once. Reuse the models until they are out of date.
 >
 
 #### Make Models
-1) Set positive and negative training sets
-2) Compute models
+1) Make directories for training sets and models
+>
+> `mkdir models sets4makingmodels`.
+>
+>
+
+2) Deposit lists of paper IDs that serve as positive training examples into `sets4makingmodels`, one for each model. The file name of each list will be the model name.
+
+3) Edit a list of paper IDs that serve as negative training examples and save it as `negative.list in `/data/textpresso/classifiers/nn/`. The list serves as negative training examples for all models that are to be trained.
+
+4) Make a json directory and deposit  a file
+>
+> `mkdir json`
+>
+The edit a file named `json/crossvalidate_mm_template.json`. An example file is as follows:
+
+>`{
+>    "task" : "crossvalidate",
+>    "document model" : "WRKDIR/celegans.doc",
+>    "class 1 list" : "WRKDIR/list1",
+>    "class 2 list" : "WRKDIR/list2",
+>    "model name" : "WRKDIR/model",
+>    "cross validation factor" : 5,
+>    "number of iterations" : 1,
+>    "nn configuration" : "23 11"
+>}`
+
+
+
+
+
+
+4) Compute models
 
 ## Run NN Classifiers
 
