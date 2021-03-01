@@ -173,12 +173,10 @@ The edit a file named `json/crossvalidate_mm_template.json`. An example file is 
 >    "nn configuration" : "23 11"
 >}`
 
-
-
-
-
-
-4) Compute models
+5) Compute models
+>
+>`tpnn-makemodels-high-recall.sh /data/textpresso/classifiers/nn &> ../../tmp/tmhr.out &`
+>
 
 ## Run NN Classifiers
 
