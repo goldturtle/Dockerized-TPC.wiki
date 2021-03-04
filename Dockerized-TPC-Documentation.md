@@ -114,29 +114,29 @@ Check for segmentation faults. If they occur, remove tpcas-2 files that cause th
 This step only has to be done once. Reuse the models until they are out of date.
 
 #### Compile and Install tpneuralnet
-> `cd /data/textpresso/tpneuralnets/`.
+> `cd /data/textpresso/tpneuralnets/`
 >
-> `mkdir build && cd build`.
+> `mkdir build && cd build`
 >
-> `cmake -DCMAKE_BUILD_TYPE=Release ..`.
+> `cmake -DCMAKE_BUILD_TYPE=Release ..`
 >
 > `make -j 8 && make install`.
 
 #### Compile and Install wordembeddings
-> `cd /data/textpresso/wordembeddings/`.
+> `cd /data/textpresso/wordembeddings/`
 >
-> `mkdir build && cd build`.
+> `mkdir build && cd build`
 >
-> `cmake -DCMAKE_BUILD_TYPE=Release ..`.
+> `cmake -DCMAKE_BUILD_TYPE=Release ..`
 >
 > `make -j 8 && make install`.
 
 #### Compute Word Vectors
->`mkdir -p /data/textpresso/classifiers/nn/tpcas-1/`.
+>`mkdir -p /data/textpresso/classifiers/nn/tpcas-1/`
 >
-> `cd /data/textpresso/classifiers/nn/`.
+> `cd /data/textpresso/classifiers/nn/`
 >
->`rsync -av --exclude 'images' /data/textpresso/tpcas-1/C.\ elegans tpcas-1/.`.
+>`rsync -av --exclude 'images' /data/textpresso/tpcas-1/C.\ elegans tpcas-1/.`
 >
 >`01computeceleganswordmodel.sh &>../../tmp/01computeceleganswordmodel.out`.
 
@@ -158,7 +158,7 @@ This step only has to be done once. Reuse the models until they are out of date.
 
 4) Make a json directory and deposit  a file
 >
-> `mkdir json`
+> `mkdir json`.
 >
 The edit a file named `json/crossvalidate_mm_template.json`. An example file is as follows:
 
@@ -171,22 +171,41 @@ The edit a file named `json/crossvalidate_mm_template.json`. An example file is 
 >    "cross validation factor" : 5,
 >    "number of iterations" : 1,
 >    "nn configuration" : "23 11"
->}`
+>}`.
 
 5) Compute models
 >
->`tpnn-makemodels-high-recall.sh /data/textpresso/classifiers/nn &> ../../tmp/tmhr.out &`
+>`tpnn-makemodels-high-recall.sh /data/textpresso/classifiers/nn &> ../../tmp/tmhr.out &`.
 >
 
 ## Run NN Classifiers
 
-1) rsync -av --exclude 'images' ../../../tpcas-1/C.\ elegans
-2) 02createcelegansdocvectors.sh
-3) 03makelist.sh 
-4) 04classify.sh 
-5) makehtmls.sh predictions results
+1) Update directory of papers that are to be classified:
+> `cd /data/textpresso/classifiers/nn/tpcas-1`
+>
+> `rsync -av --exclude 'images' ../../../tpcas-1/C.\ elegans .`.
+>
 
-#### Rsync with textpressocentral.org
+2) Create document vectors for updated papers:
+>
+> `02createcelegansdocvectors.sh &>../../../tmp/02createcelegansdocvectors.out&`.
+> 
 
-1) rsync -av --delete-after celeganstpc/ textpressocentral.org:/data/celeganstpc/
+3) Make (incremental) list of new papers to be classified:
+>
+> `03makelist.sh`.
+> 
+4) Classify paper:
+>
+> `mkdir /data/textpresso/classifiers/nn/predictions`
+>
+> `04classify.sh`.
+>
 
+5) Make HTML Pages for WormBase Curators:
+>
+> `mkdir /data/textpresso/classifiers/nn/results`
+>
+> `makehtmls.sh predictions results`
+>
+> `rsync -av /data/textpresso/classifiers/nn/results/ /data/textpresso/classifiers/NNClassification/`.
