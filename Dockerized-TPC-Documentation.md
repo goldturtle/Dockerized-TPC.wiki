@@ -160,8 +160,8 @@ This step only has to be done once. Reuse the models until they are out of date.
 >
 > `mkdir json`.
 >
-The edit a file named `json/crossvalidate_mm_template.json`. An example file is as follows:
 
+Then edit a file named `json/crossvalidate_mm_template.json`. An example file is as follows:
 >`{
 >    "task" : "crossvalidate",
 >    "document model" : "WRKDIR/celegans.doc",
@@ -195,11 +195,18 @@ The edit a file named `json/crossvalidate_mm_template.json`. An example file is 
 >
 > `03makelist.sh`.
 > 
-4) Classify paper:
->
+4) Edit a file named `/data/textpresso/classifiers/nn/json/predict_pr_template.json`. An example file is as follows:
+>`{
+>    "task" : "predict",
+>    "document model" : "WRKDIR/celegans.doc",
+>    "document list" : "WRKDIR/pool4predictions",
+>    "model name" : "WRKDIR/model"
+>}`.
+
+5) Classify papers:
 > `mkdir /data/textpresso/classifiers/nn/predictions`
 >
-> `04classify.sh`.
+> `04classify.sh &>../../../tmp/04classify.out&`.
 >
 
 5) Make HTML Pages for WormBase Curators:
