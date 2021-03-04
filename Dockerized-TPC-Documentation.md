@@ -211,7 +211,9 @@ Then edit a file named `json/crossvalidate_mm_template.json`. An example file is
 
 5) Make HTML Pages for WormBase Curators:
 >
-> `mkdir /data/textpresso/classifiers/nn/results`
+> `cd /data/textpresso/classifiers/nn`
+>
+> `mkdir results`
 >
 > `makehtmls.sh predictions results`
 >
