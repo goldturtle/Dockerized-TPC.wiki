@@ -62,7 +62,7 @@
 > `03pdf2cas.sh &>/data/textpresso/tmp/03.out`.
 >
 
-Because of the way batch jobs are runs, and as faulty PDFs might cause a segmentation fault that cannot be caught, this step needs to be repeated until no more NXMLs are converted.
+Because of the way batch jobs are runs, and as faulty PDFs might cause a segmentation fault that cannot be caught, this step needs to be repeated until no more PDFs are converted.
 
 4) Convert NXMLs to tpcas-1 files:
 >
