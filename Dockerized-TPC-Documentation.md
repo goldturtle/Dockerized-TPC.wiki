@@ -64,6 +64,11 @@
 
 Because of the way batch jobs are runs, and as faulty PDFs might cause a segmentation fault that cannot be caught, this step needs to be repeated until no more PDFs are converted.
 
+The PDFs that caused a segmentation fault can be converted and processed by other means, i.e., through plain-text conversion. To do that, type
+>
+> `03catch.non-conv.pdfs.4.cas1.sh &>/data/textpresso/tmp/03a.out`.
+>
+
 4) Convert NXMLs to tpcas-1 files:
 >
 > `04xml2cas.sh &>/data/textpresso/tmp/04.out`.
