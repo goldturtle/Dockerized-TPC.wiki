@@ -74,7 +74,7 @@ The PDFs that caused a segmentation fault can be converted and processed by othe
 > `04xml2cas.sh &>/data/textpresso/tmp/04.out`.
 >
 
-Because of the way batch jobs are runs, and as faulty NXMLs might cause a segmentation fault that cannot be caught, this step needs to be repeated until no more NXMLs are converted.
+Because of the way batch jobs are runs, and as faulty NXMLs might cause a segmentation fault that cannot be caught, this step needs to be repeated until no more NXMLs are converted. This also applies if an article2cas process is a run-away process and needs to be killed.
 
 5) Add images from PMCOA to tpcas-1 files:
 >
