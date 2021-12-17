@@ -1,3 +1,6 @@
+These instruction will show you how to classify papers using the Textpresso Neural Networks framework. If any instructions are unclear, feel free to drop us an email at textpresso (at) caltech (dot) edu.
+
+
 # Start the Docker Image
 ## Prepare the Image
 
