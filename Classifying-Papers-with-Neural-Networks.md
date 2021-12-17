@@ -1,7 +1,22 @@
 # Start the Docker Image
-Go to [textmining.textpresso.org/tpnn](http://textmining.textpresso.org/tpnn), choose the version directory and download the image 
+## Prepare the Image
 
-`tpc-hmm-tpnn.tgz`
+* Go to [textmining.textpresso.org/tpnn](http://textmining.textpresso.org/tpnn), choose the version directory and download the image `tpc-hmm-tpnn.tgz`.
+* Load the Docker image
+>
+>  `docker load < tpc-hmm-tpnn.tgz`
+>
+
+## Run the Docker Image
+* Make your working directory:
+>
+> `mkdir -p <full path of your classifier directory>`
+>
+* Start the image. A bash shell within the container will be started:
+>
+>`docker run -v <full path of your classifier directory>:/classifier -it tpc-hmm-tpnn bash`
+>
+
 
 # Prepare The Corpus
 ## vvv
