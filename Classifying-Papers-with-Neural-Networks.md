@@ -21,7 +21,9 @@ These instruction will show you how to classify papers using the Textpresso Neur
 
 > `mkdir -p <full path of your classifier directory>/tpcas-1`
 >
-*
+* Copy PDFs to <full path of your classifier directory>/raw_files/pdf
+
+The classifying algorithm relies on a pool of articles that contain a training set, a set of papers to be classified, and other articles that will make up a 'background' of articles. Copy all PDFs of these articles into <full path of your classifier directory>/raw_files/pdf.
 
 * Start the image. A bash shell within the container will be started:
 >
