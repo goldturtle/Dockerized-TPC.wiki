@@ -10,14 +10,22 @@ These instruction will show you how to classify papers using the Textpresso Neur
 >  `docker load < tpc-hmm-tpnn.tgz`
 >
 
-## Run the Docker Image
-* Make your working directory:
+## Prepare Directories and Files on Host System and Run the Docker Image
+* Make your working directory and some sub-directories therein:
 >
 > `mkdir -p <full path of your classifier directory>`
+
+> `mkdir -p <full path of your classifier directory>/tmp`
+
+> `mkdir -p <full path of your classifier directory>/raw_files/pdf`
+
+> `mkdir -p <full path of your classifier directory>/tpcas-1`
 >
+*
+
 * Start the image. A bash shell within the container will be started:
 >
->`docker run -v <full path of your classifier directory>:/classifier -it tpc-hmm-tpnn bash`
+>`docker run -v <full path of your classifier directory>:/data/textpresso -it tpc-hmm-tpnn bash`
 >
 
 
