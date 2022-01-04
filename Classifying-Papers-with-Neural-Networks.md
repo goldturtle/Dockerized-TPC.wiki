@@ -36,6 +36,7 @@ The classifying algorithm relies on a pool of articles that contain a training s
 > `mkdir -p <full path of your classifier directory>/raw_files/pdf/corpus`
 > 
 > `for i in $(cat <full path of your classifier directory>/tmp/pdflist); do mkdir -p <full path of your classifier directory>/raw_files/pdf/corpus; done`
+>
 
 
 ## Run the Docker Image
