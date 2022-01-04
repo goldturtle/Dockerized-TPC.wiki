@@ -10,28 +10,42 @@ These instruction will show you how to classify papers using the Textpresso Neur
 >  `docker load < tpc-hmm-tpnn.tgz`
 >
 
-## Prepare Directories and Files on Host System and Run the Docker Image
+## Prepare Directories on the Host System
 * Make your working directory and some sub-directories therein:
 >
 > `mkdir -p <full path of your classifier directory>`
-
+>
 > `mkdir -p <full path of your classifier directory>/tmp`
-
+>
 > `mkdir -p <full path of your classifier directory>/raw_files/pdf`
-
+>
 > `mkdir -p <full path of your classifier directory>/tpcas-1`
 >
-* Copy PDFs to `<full path of your classifier directory>/raw_files/pdf`
 
-The classifying algorithm relies on a pool of articles that contain a training set, a set of papers to be classified, and other articles that will make up a 'background' of articles. Copy all PDFs of these articles into `<full path of your classifier directory>/raw_files/pdf`.
+## Prepare the Corpus on the Host System
+The classifying algorithm relies on a pool of articles that contain a training set, a set of papers to be classified, and other articles that will make up a 'background' of articles. Perform the following steps in order to prepare the corpus for processing:
 
+* Create the directory `<full path of your classifier directory>/tmp/corpus`.
+> `mkdir -p <full path of your classifier directory>/tmp/corpus`.
+* Copy PDFs to `<full path of your classifier directory>/tmp/corpus`
+* Execute the following commands:
+> `cd <full path of your classifier directory>/tmp/corpus`
+>
+> `ls > <full path of your classifier directory>/tmp/pdflist`
+>
+> `mkdir -p <full path of your classifier directory>/raw_files/pdf/corpus`
+> 
+> `for i in $(cat <full path of your classifier directory>/tmp/pdflist); do mkdir -p <full path of your classifier directory>/raw_files/pdf/corpus; done`
+
+
+## Run the Docker Image
 * Start the image. A bash shell within the container will be started:
 >
 >`docker run -v <full path of your classifier directory>:/data/textpresso -it tpc-hmm-tpnn bash`
 >
 
 
-# Prepare The Corpus
+# .... 
 ## vvv
 # Train the Model
 # Classify New Papers
