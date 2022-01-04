@@ -45,8 +45,16 @@ The classifying algorithm relies on a pool of articles that contain a training s
 >`docker run -v <full path of your classifier directory>:/data/textpresso -it tpc-hmm-tpnn bash`
 >
 
+# PDF to Text Conversion.
+* In the bash shell of the container, type the following command to convert PDFs to machine-readable text:
+> `03pdf2cas.sh`
+* Wait for the process to finish.
+
 # Calculate Word Embeddings and Document Vectors
+The algorithm uses [Word Embeddings](https://en.wikipedia.org/wiki/Word_embedding) to calculate word vectors first. The latter are then used to compute a document vector for each pdf.
+
 ## Word Embeddings
-The algorithm uses [Word Embedding](https://en.wikipedia.org/wiki/Word_embedding)
+## Document Vectors
+
 # Train the Model
 # Classify New Papers
