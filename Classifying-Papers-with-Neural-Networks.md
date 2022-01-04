@@ -1,7 +1,7 @@
 These instruction will show you how to classify papers using the Textpresso Neural Networks framework. If any instructions are unclear, feel free to drop us an email at textpresso (at) caltech (dot) edu.
 
 
-# Start the Docker Image
+# Prepare Data and Image, then Run Image
 ## Prepare the Image
 
 * Go to [textmining.textpresso.org/tpnn](http://textmining.textpresso.org/tpnn), choose the version directory and download the image `tpc-hmm-tpnn.tgz`.
@@ -45,8 +45,8 @@ The classifying algorithm relies on a pool of articles that contain a training s
 >`docker run -v <full path of your classifier directory>:/data/textpresso -it tpc-hmm-tpnn bash`
 >
 
-
-# .... 
-## vvv
+# Calculate Word Embeddings and Document Vectors
+## Word Embeddings
+The algorithm uses [Word Embedding](https://en.wikipedia.org/wiki/Word_embedding)
 # Train the Model
 # Classify New Papers
