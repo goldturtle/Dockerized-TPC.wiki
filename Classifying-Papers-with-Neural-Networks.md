@@ -57,6 +57,8 @@ The algorithm uses [Word Embeddings](https://en.wikipedia.org/wiki/Word_embeddin
 > `01computewordmodel.sh -m /data/textpresso/corpus.word -c /data/textpresso/tpcas-1/corpus`
 
 ## Document Vectors
+* Similarly, for computing the document vectors, type the following command in the container bash shell:
+> `02createdocvectors.sh -m /data/textpresso/corpus.word.vec -c /data/textpresso/tpcas-1/corpus -d /data/textpresso/corpus.doc`
 
 # Train the Model
 # Classify New Papers
