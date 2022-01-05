@@ -1,1 +1,1 @@
-(c) 2022 Hans-Michael Muller
+© 2022 Hans-Michael Muller
