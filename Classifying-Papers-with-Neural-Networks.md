@@ -53,7 +53,7 @@ The classifying algorithm relies on a pool of articles that contain a training s
 The algorithm uses [Word Embeddings](https://en.wikipedia.org/wiki/Word_embedding) to calculate word vectors first. The latter are then used to compute a document vector for each pdf.
 
 ## Word Embeddings
-* To compute word vectors by typing the following command in the container bash shell:
+* To compute word vectors type the following command in the container bash shell:
 > `01computewordmodel.sh -m /data/textpresso/corpus.word -c /data/textpresso/tpcas-1/corpus`
 
 ## Document Vectors
