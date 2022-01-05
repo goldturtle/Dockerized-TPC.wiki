@@ -5,7 +5,7 @@ These instruction will show you how to classify papers using the Textpresso Neur
 ## Prepare the Image
 
 * Go to [textmining.textpresso.org/tpnn](http://textmining.textpresso.org/tpnn), choose the version directory and download the image `tpc-hmm-tpnn.tgz`.
-* Load the Docker image
+* Load the Docker image:
 >
 >  `docker load < tpc-hmm-tpnn.tgz`
 >
@@ -27,7 +27,7 @@ The classifying algorithm relies on a pool of articles that contain a training s
 
 * Create the directory `<full path of your classifier directory>/tmp/corpus`.
 > `mkdir -p <full path of your classifier directory>/tmp/corpus`.
-* Copy PDFs to `<full path of your classifier directory>/tmp/corpus`
+* Copy PDFs to `<full path of your classifier directory>/tmp/corpus`.
 * Execute the following commands:
 > `cd <full path of your classifier directory>/tmp/corpus`
 >
@@ -37,7 +37,6 @@ The classifying algorithm relies on a pool of articles that contain a training s
 > 
 > `for i in $(cat <full path of your classifier directory>/tmp/pdflist); do mkdir -p <full path of your classifier directory>/raw_files/pdf/corpus/$i; mv $i <full path of your classifier directory>/raw_files/pdf/corpus/$i/.; done`
 >
-
 
 ## Run the Docker Image
 * Start the image. A bash shell within the container will be started:
@@ -54,6 +53,9 @@ The classifying algorithm relies on a pool of articles that contain a training s
 The algorithm uses [Word Embeddings](https://en.wikipedia.org/wiki/Word_embedding) to calculate word vectors first. The latter are then used to compute a document vector for each pdf.
 
 ## Word Embeddings
+* To compute word vectors by typing the following command in the container bash shell:
+> `01computewordmodel.sh -m /data/textpresso/corpus.word -c /data/textpresso/tpcas-1/corpus`
+
 ## Document Vectors
 
 # Train the Model
