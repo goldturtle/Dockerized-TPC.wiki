@@ -3,7 +3,6 @@ These instruction will show you how to classify papers using the Textpresso Neur
 
 # Prepare Data and Image, then Run Image
 ## Prepare the Image
-
 * Go to [textmining.textpresso.org/tpnn/images](http://textmining.textpresso.org/tpnn/images), choose the version directory and download the image `tpc-hmm-tpnn.tgz`.
 * Load the Docker image:
 >
@@ -63,9 +62,17 @@ The algorithm uses [Word Embeddings](https://en.wikipedia.org/wiki/Word_embeddin
 # Train the Model
 ## Downloading JSON Files and Scripts
 JSON files and scripts are not part of of the Docker image as they change frequently. This also helps with familiarizing the user with the system and enables her to make changes confidently.
-### JSON files
-* Create the json directory:
-> `mkdir -p /data/textpresso/json`
 
+### JSON files
+* On the host system create the json directory:
+> `mkdir -p <full path of your classifier directory>/json`
+
+* Download all JSON files in the directory [textmining.textpresso.org/tpnn/images](http://textmining.textpresso.org/tpnn/images) and place them in the directory `<full path of your classifier directory>/json`.
+
+### Scripts
+* On the host system create the script directory:
+> `mkdir -p <full path of your classifier directory>/scripts`
+
+* Download all scripts in the directory [textmining.textpresso.org/tpnn/scripts](http://textmining.textpresso.org/tpnn/scripts) and place them in the directory `<full path of your classifier directory>/scripts`.
 
 # Classify New Papers
