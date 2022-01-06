@@ -86,7 +86,7 @@ Put the larger set into `<full path of your classifier directory>/training/posit
 * In the container shell, train the model:
 > `/data/textpresso/scripts/mcc.train.sh`
 
-
+# Test the Model
 
 
 
