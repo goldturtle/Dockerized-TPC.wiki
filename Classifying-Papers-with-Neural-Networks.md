@@ -22,7 +22,7 @@ These instruction will show you how to classify papers using the Textpresso Neur
 >
 
 ## Prepare the Corpus on the Host System
-The classifying algorithm relies on a pool of articles that contain a training set, a set of papers to be classified, and other articles that will make up a 'background' of articles. All three sets are necessary to compute robust word vectors from which document vectors are built. Perform the following steps in order to prepare the corpus for processing:
+The classifying algorithm relies on a pool of articles that are positive and negative with respect to the classification that is to be performed, a set of papers to be classified, and other articles that will make up a 'background' of articles. All three sets are necessary to compute robust word vectors from which document vectors are built. Perform the following steps in order to prepare the corpus for processing:
 
 * Create the directory `<full path of your classifier directory>/tmp/corpus`.
 > `mkdir -p <full path of your classifier directory>/tmp/corpus`.
@@ -76,6 +76,15 @@ JSON files and scripts are not part of of the Docker image as they change freque
 * Download all scripts in the directory [textmining.textpresso.org/tpnn/scripts](http://textmining.textpresso.org/tpnn/scripts) and place them in the directory `<full path of your classifier directory>/scripts`.
 
 ### Training
+* On the host system create a `training` and `testing` directory:
+> `mkdir -p <full path of your classifier directory>/training`
+>
+> `mkdir -p <full path of your classifier directory>/testing`
+* Split the positive set into a training and testing set at a 1:1 ratio or higher. Make sure that the sets are randomized (to avoid biases).
+Put the larger set into `<full path of your classifier directory>/training/positive` and the smaller set into `<full path of your classifier directory>/testing/positive`.
+* Repeat the last step with the negative set and put them into `<full path of your classifier directory>/training/negative` and `<full path of your classifier directory>/testing/negative` respectively.
+
+
 
 
 
