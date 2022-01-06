@@ -80,9 +80,11 @@ JSON files and scripts are not part of of the Docker image as they change freque
 > `mkdir -p <full path of your classifier directory>/training`
 >
 > `mkdir -p <full path of your classifier directory>/testing`
-* Split the positive set into a training and testing set at a 1:1 ratio or higher. Make sure that the sets are randomized (to avoid biases).
+* Split the positive set into a training and testing set at a 1:1 or higher ratio. Make sure that the sets are randomized (to avoid biases).
 Put the larger set into `<full path of your classifier directory>/training/positive` and the smaller set into `<full path of your classifier directory>/testing/positive`.
 * Repeat the last step with the negative set and put them into `<full path of your classifier directory>/training/negative` and `<full path of your classifier directory>/testing/negative` respectively.
+* In the container shell, train the model:
+> `/data/textpresso/scripts/mcc.train.sh`
 
 
 
