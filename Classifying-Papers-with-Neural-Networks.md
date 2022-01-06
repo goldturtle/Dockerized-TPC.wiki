@@ -4,7 +4,7 @@ These instruction will show you how to classify papers using the Textpresso Neur
 # Prepare Data and Image, then Run Image
 ## Prepare the Image
 
-* Go to [textmining.textpresso.org/tpnn](http://textmining.textpresso.org/tpnn), choose the version directory and download the image `tpc-hmm-tpnn.tgz`.
+* Go to [textmining.textpresso.org/tpnn/images](http://textmining.textpresso.org/tpnn/images), choose the version directory and download the image `tpc-hmm-tpnn.tgz`.
 * Load the Docker image:
 >
 >  `docker load < tpc-hmm-tpnn.tgz`
