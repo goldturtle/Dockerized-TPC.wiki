@@ -22,7 +22,7 @@ These instruction will show you how to classify papers using the Textpresso Neur
 >
 
 ## Prepare the Corpus on the Host System
-The classifying algorithm relies on a pool of articles that contain a training set, a set of papers to be classified, and other articles that will make up a 'background' of articles. Perform the following steps in order to prepare the corpus for processing:
+The classifying algorithm relies on a pool of articles that contain a training set, a set of papers to be classified, and other articles that will make up a 'background' of articles. All three sets are necessary to compute robust word vectors from which document vectors are built. Perform the following steps in order to prepare the corpus for processing:
 
 * Create the directory `<full path of your classifier directory>/tmp/corpus`.
 > `mkdir -p <full path of your classifier directory>/tmp/corpus`.
@@ -74,5 +74,10 @@ JSON files and scripts are not part of of the Docker image as they change freque
 > `mkdir -p <full path of your classifier directory>/scripts`
 
 * Download all scripts in the directory [textmining.textpresso.org/tpnn/scripts](http://textmining.textpresso.org/tpnn/scripts) and place them in the directory `<full path of your classifier directory>/scripts`.
+
+### Training
+
+
+
 
 # Classify New Papers
