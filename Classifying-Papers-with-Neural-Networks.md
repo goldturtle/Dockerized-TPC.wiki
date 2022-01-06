@@ -61,4 +61,11 @@ The algorithm uses [Word Embeddings](https://en.wikipedia.org/wiki/Word_embeddin
 > `02createdocvectors.sh -m /data/textpresso/corpus.word.vec -c /data/textpresso/tpcas-1/corpus -d /data/textpresso/corpus.doc`
 
 # Train the Model
+## Downloading JSON Files and Scripts
+JSON files and scripts are not part of of the Docker image as they change frequently. This also helps with familiarizing the user with the system and enables her to make changes confidently.
+### JSON files
+* Create the json directory:
+> `mkdir -p /data/textpresso/json`
+
+
 # Classify New Papers
