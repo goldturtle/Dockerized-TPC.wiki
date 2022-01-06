@@ -67,7 +67,7 @@ JSON files and scripts are not part of of the Docker image as they change freque
 * On the host system create the json directory:
 > `mkdir -p <full path of your classifier directory>/json`
 
-* Download all JSON files in the directory [textmining.textpresso.org/tpnn/images](http://textmining.textpresso.org/tpnn/images) and place them in the directory `<full path of your classifier directory>/json`.
+* Download all JSON files in the directory [textmining.textpresso.org/tpnn/json](http://textmining.textpresso.org/tpnn/json) and place them in the directory `<full path of your classifier directory>/json`.
 
 ### Scripts
 * On the host system create the script directory:
