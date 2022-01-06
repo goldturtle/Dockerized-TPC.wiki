@@ -89,6 +89,6 @@ Put the larger set into `<full path of your classifier directory>/training/posit
 # Test the Model
 
 
-
+![Snapshot of MCC Test Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Test.png)
 
 # Classify New Papers
