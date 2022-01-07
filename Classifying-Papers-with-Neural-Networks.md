@@ -75,6 +75,10 @@ JSON files and scripts are not part of of the Docker image as they change freque
 
 * Download all scripts in the directory [textmining.textpresso.org/tpnn/scripts](http://textmining.textpresso.org/tpnn/scripts) and place them in the directory `<full path of your classifier directory>/scripts`.
 
+* Change the permissions for all scripts so they can be executed:
+> `chmod 755 <full path of your classifier directory>/scripts/*.sh`
+
+
 ## Training
 * On the host system create a `training` and `testing` directory:
 > `mkdir -p <full path of your classifier directory>/training`
