@@ -59,7 +59,7 @@ The algorithm uses [Word Embeddings](https://en.wikipedia.org/wiki/Word_embeddin
 * Similarly, for computing the document vectors, type the following command in the container bash shell:
 > `02createdocvectors.sh -m /data/textpresso/corpus.word.vec -c /data/textpresso/tpcas-1/corpus -d /data/textpresso/corpus.doc`
 
-# Train the Model
+# Train and Test the Model
 ## Downloading JSON Files and Scripts
 JSON files and scripts are not part of of the Docker image as they change frequently. This also helps with familiarizing the user with the system and enables her to make changes confidently.
 
@@ -75,7 +75,7 @@ JSON files and scripts are not part of of the Docker image as they change freque
 
 * Download all scripts in the directory [textmining.textpresso.org/tpnn/scripts](http://textmining.textpresso.org/tpnn/scripts) and place them in the directory `<full path of your classifier directory>/scripts`.
 
-### Training
+## Training
 * On the host system create a `training` and `testing` directory:
 > `mkdir -p <full path of your classifier directory>/training`
 >
@@ -86,15 +86,13 @@ Put the larger set into `<full path of your classifier directory>/training/posit
 * In the container shell, train the model:
 > `/data/textpresso/scripts/mcc.train.sh`
 
-### Test the Model
-
-### Configuration File
+## Testing
 
 ![Snapshot of MCC Test Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Test.png)
 
 Explain screenshot and two last lines.
 
-# Tuning the Model.
+## Tuning
 
 Explain all parameters in json file and how they influence the result.
 
