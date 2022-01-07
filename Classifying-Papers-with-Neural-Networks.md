@@ -88,9 +88,11 @@ JSON files and scripts are not part of of the Docker image as they change freque
 Put the larger set into `<full path of your classifier directory>/training/positive` and the smaller set into `<full path of your classifier directory>/testing/positive`. The sets should consists of unique identifiers and should uniquely (partially) match the corresponding entries in `/data/textpresso/corpus.doc.lbs`
 * Repeat the last step with the negative set and put them into `<full path of your classifier directory>/training/negative` and `<full path of your classifier directory>/testing/negative` respectively.
 * In the container shell, train the model:
-> `/data/textpresso/scripts/mcc.train.sh`
+> `/data/textpresso/scripts/mcc.train.sh /data/textpresso`
 
 ## Testing
+* Test the model by typing in the container shell:
+> `/data/textpresso/scripts/mcc.train.sh /data/textpresso`
 
 ![Snapshot of MCC Test Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Test.png)
 
