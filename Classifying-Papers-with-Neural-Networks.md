@@ -94,15 +94,20 @@ Put the larger set into `<full path of your classifier directory>/training/posit
 
 Explain screenshot and two last lines.
 
+# Tuning the Model.
+
+Explain all parameters in json file and how they influence the result.
 
 # Classify New Papers
-Procedure & another screenshot
+Procedure 
+
+another screenshot
 
 explain screenshot
 
 
-
 # What if I Don't Have a Negative Training Set?
 
-Explain all parameters in json file and how they influence the result.
+Contact the genius.
+
 
