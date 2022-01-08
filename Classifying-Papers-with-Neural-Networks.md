@@ -95,10 +95,19 @@ Put the larger set into `<full path of your classifier directory>/training/posit
 > `/data/textpresso/scripts/mcc.train.sh /data/textpresso`
 
 ![Snapshot of MCC Test Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Test.png)
-
-Explain screenshot and two last lines.
+The second and third line from the bottom of the screenshot describe the performance of the model. All negative samples are identified as negative with an average percentage of 90.45%. All positive samples are identified as positive with an average percentage of 96.46%.
 
 ## Tuning
+Sometimes the performance of the model is not satisfactory. There are two remedies that can be tried: get a better training set or tune some of the parameters the algorithm need. The parameters used are as follows:
+
+### **beta**
+"beta" : 0.0,
+"configuration" : "64",
+"maximal number of samples" : 40000,
+"maximal number of iterations" : 200,
+"tolerance" : 0.01
+
+
 
 Explain all parameters in json file and how they influence the result.
 
