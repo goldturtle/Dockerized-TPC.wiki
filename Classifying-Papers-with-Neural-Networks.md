@@ -98,14 +98,17 @@ Put the larger set into `<full path of your classifier directory>/training/posit
 The second and third line from the bottom of the screenshot describe the performance of the model. All negative samples are identified as negative with an average percentage of 90.45%. All positive samples are identified as positive with an average percentage of 96.46%.
 
 ## Tuning
-Sometimes the performance of the model is not satisfactory. There are two remedies that can be tried: get a better training set or tune some of the parameters the algorithm need. The parameters used are as follows:
+Sometimes the performance of the model is not satisfactory. There are two remedies that can be tried: get a better training set or tune some of the parameters the algorithm need. The relevant parameters are set in `/data/textpresso/json/mcc_train_template.json` and are:
 
-### **beta**
-The algorithm includes an [L2 regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)). beta is what's called lambda in other representation and is the coefficient with which the square of the weights are multiplied. It's used to prevent overfitting. beta=0 can cause overfitting as the model is fit as good as can be. A big beta causes underfitting and renders the model useless.
+### **_beta_**
+The algorithm includes an [L2 regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)). _beta_ is what's called lambda in other representation and is the coefficient with which the square of the weights are multiplied and then added to the objective function. It's used to prevent overfitting. _beta_=0 can cause overfitting as the model is fit as good as can be. A big _beta_ causes underfitting and renders the model useless.
 
-### **configuration**
-"maximal number of samples" : 40000,
-"maximal number of iterations" : 200,
+### **_configuration_**
+The neural network consists of 200 input neurons (as the document vectors are 200-dimensional) and two output neurons for the two classes 'positive' and 'negative'. In-between those two layers are hidden layers and the _configuration_ string describes the configuration. For example, a "100" would set one hidden layer with 100 neurons. A "100 50" would set a layer of 100 neurons that are connected to the 200 input layers one one side and to 50 neuron on the other side. The 50 neurons are then automatically connected to the 2 output layers. And so on.
+
+### **_maximal number of iterations_**
+
+
 "tolerance" : 0.01
 
 
