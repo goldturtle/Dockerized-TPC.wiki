@@ -104,16 +104,10 @@ Sometimes the performance of the model is not satisfactory. There are two remedi
 The algorithm includes an [L2 regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)). _beta_ is what's called lambda in other representation of this subject  and is the coefficient with which the square of the weights are multiplied and then added to the objective function. It's used to prevent overfitting. _beta_=0 can cause overfitting as the model is fit as good as can be. A large _beta_ causes underfitting and renders the model useless.
 
 ### **_configuration_**
-The neural network consists an input layer of 200 neurons (as the document vectors are 200-dimensional) and an output layer containing two neurons (for the two classes 'positive' and 'negative'). In-between those two layers are hidden layers and the _configuration_ string describes their configuration. For example, a "100" would set one hidden layer with 100 neurons, connecting to the outputs of the 200 neurons of the input layer on the one side and then connecting to the inputs of the 2 neurons of the output layer. A "100 50" would set a layer of 100 neurons that are connected to the outputs of 200 neurons of the input layer one one side and to 50 neuron on the other side (the second hidden layer). The 50 neurons are then automatically connected to the 2 neurons of the output layer. And so on.
+The neural network consists an input layer of 200 neurons (as the document vectors are 200-dimensional) and an output layer containing two neurons (for the two classes 'positive' and 'negative'). In-between those two layers are hidden layers and the _configuration_ string describes their configuration. For example, a "100" would set one hidden layer with 100 neurons, connecting to the outputs of the 200 neurons of the input layer on the one side and then connecting to the inputs of the 2 neurons of the output layer. A "100 50" would set a layer of 100 neurons that are connected to the outputs of 200 neurons of the input layer one one side and to 50 neuron on the other side (the second hidden layer). The outputs of the second layer (50 neurons) are then automatically connected to the inputs of the 2 neurons of the output layer. And so on.
 
-### **_maximal number of iterations_**
-
-
-"tolerance" : 0.01
-
-
-
-Explain all parameters in json file and how they influence the result.
+### **_maximal number of iterations_** and **_tolerance_**
+The algorithm stops training when either a maximal number of iterations is reached or the value of the objective function drops below a certain threshold (called tolerance here). Set your desired values with these two parameters.
 
 # Classify New Papers
 Procedure 
