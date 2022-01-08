@@ -101,8 +101,9 @@ The second and third line from the bottom of the screenshot describe the perform
 Sometimes the performance of the model is not satisfactory. There are two remedies that can be tried: get a better training set or tune some of the parameters the algorithm need. The parameters used are as follows:
 
 ### **beta**
-"beta" : 0.0,
-"configuration" : "64",
+The algorithm includes an [L2 regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)). beta is what's called lambda in other representation and is the coefficient with which the square of the weights are multiplied. It's used to prevent overfitting. beta=0 can cause overfitting as the model is fit as good as can be. A big beta causes underfitting and renders the model useless.
+
+### **configuration**
 "maximal number of samples" : 40000,
 "maximal number of iterations" : 200,
 "tolerance" : 0.01
