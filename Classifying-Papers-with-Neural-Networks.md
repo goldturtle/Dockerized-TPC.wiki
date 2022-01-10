@@ -85,7 +85,7 @@ JSON files and scripts are not part of of the Docker image as they change freque
 >
 > `mkdir -p <full path of your classifier directory>/testing`
 * Split the positive set into a training and testing set at a 1:1 or higher ratio. Make sure that the sets are randomized (to avoid biases).
-Put the larger set into `<full path of your classifier directory>/training/positive` and the smaller set into `<full path of your classifier directory>/testing/positive`. The files describing the sets should consists of unique identifiers and should uniquely (partially) match the corresponding entries in `/data/textpresso/corpus.doc.lbs`.
+Put the larger set into `<full path of your classifier directory>/training/positive` and the smaller set into `<full path of your classifier directory>/testing/positive`. The files describing the sets should consists of unique identifiers and should uniquely (but possibly partially) match the corresponding entries in `/data/textpresso/corpus.doc.lbs`.
 * Repeat the last step with the negative set and put them into `<full path of your classifier directory>/training/negative` and `<full path of your classifier directory>/testing/negative` respectively.
 * In the container shell, train the model:
 > `/data/textpresso/scripts/mcc.train.sh /data/textpresso`
@@ -110,7 +110,14 @@ The neural network consists an input layer of 200 neurons (as the document vecto
 The algorithm stops training when either a maximal number of iterations is reached or the value of the objective function drops below a certain threshold (called tolerance here). Set your desired values with these two parameters.
 
 # Classify New Papers
-Procedure 
+## Preparing the data
+* On the host system create a `predicting` directory:
+> `mkdir -p <full path of your classifier directory>/predicting`
+* Put the IDs of the papers to be classified into `<full path of your classifier directory>/predicting/new_papers`. The file should consists of unique identifiers and should uniquely (but possibly partially) match the corresponding entries in `/data/textpresso/corpus.doc.lbs`.
+
+## Classifying
+* Run
+>`/data/textpresso/scripts/mcc.predict.sh /data/textpresso`.
 
 another screenshot
 
