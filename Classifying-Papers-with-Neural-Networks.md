@@ -122,10 +122,10 @@ The algorithm stops training when either a maximal number of iterations is reach
 
 ![Snapshot of MCC Predict Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Predict.png)
 
-In each line the predictions are sorted according to probabilities. For example, the last line WBPaper00060155 predicts the paper to be negative with a 100% probability. For this run, there is only one paper classified as positive, WBPaper00035486 with a probability of 99.9995%.
+In each line the predictions are sorted according to probabilities. For example, the last line (WBPaper00060155) predicts the paper to be negative with a 100% probability. For this run, there is only one paper classified as positive, WBPaper00035486 with a probability of 99.9995%.
 
 # What if I Don't Have a Negative Training Set?
 
-Contact the genius.
+We are currently working on a procedure to generate a negative training set if only a positive training set is available. The results will not be as good as with a model that has been trained with a given positive and negative set, but they are still useful. Contact us at textpresso (at) caltech (dot) edu for more info.
 
 
