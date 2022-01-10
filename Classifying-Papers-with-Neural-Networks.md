@@ -95,6 +95,7 @@ Put the larger set into `<full path of your classifier directory>/training/posit
 > `/data/textpresso/scripts/mcc.train.sh /data/textpresso`
 
 ![Snapshot of MCC Test Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Test.png)
+
 The second and third line from the bottom of the screenshot describe the performance of the model. All negative samples are identified as negative with an average percentage of 90.45%. All positive samples are identified as positive with an average percentage of 96.46%.
 
 ## Tuning
@@ -119,10 +120,9 @@ The algorithm stops training when either a maximal number of iterations is reach
 * Run
 >`/data/textpresso/scripts/mcc.predict.sh /data/textpresso`.
 
-another screenshot
+![Snapshot of MCC Predict Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Predict.png)
 
-explain screenshot
-
+In each line the predictions are sorted according to probabilities. For example, the last line WBPaper00060155 predicts the paper to be negative with a 100% probability. For this run, there is only one paper classified as positive, WBPaper00035486 with a probability of 99.9995%.
 
 # What if I Don't Have a Negative Training Set?
 
