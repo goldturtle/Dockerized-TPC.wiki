@@ -86,23 +86,23 @@ JSON files and scripts are not part of of the Docker image as they change freque
 > `mkdir -p <full path of your classifier directory>/testing`
 * Split the positive set into a training and testing set at a 1:1 or higher ratio. Make sure that the sets are randomized (to avoid biases).
 Put the larger set into `<full path of your classifier directory>/training/positive` and the smaller set into `<full path of your classifier directory>/testing/positive`. The files describing the sets should consists of unique identifiers and should uniquely (but possibly partially) match the corresponding entries in `/data/textpresso/corpus.doc.lbs`.
-* Repeat the last step with the negative set and put them into `<full path of your classifier directory>/training/negative` and `<full path of your classifier directory>/testing/negative` respectively.
+* Repeat the last step with the negative set and put them into `<full path of your classifier directory>/training/negative` and `<full path of your classifier directory>/testing/negative`, respectively.
 * In the container shell, train the model:
 > `/data/textpresso/scripts/mcc.train.sh /data/textpresso`
 
 ## Testing
 * Test the model by typing in the container shell:
-> `/data/textpresso/scripts/mcc.train.sh /data/textpresso`
+> `/data/textpresso/scripts/mcc.test.sh /data/textpresso`
 
 ![Snapshot of MCC Test Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Test.png)
 
-The second and third line from the bottom of the screenshot describe the performance of the model. All negative samples are identified as negative with an average percentage of 90.45%. All positive samples are identified as positive with an average percentage of 96.46%.
+The second and third line from the bottom of the screenshot describe the performance of the model. All negative samples are identified as negative with an average percentage of 90.75%. All positive samples are identified as positive with an average percentage of 96.46%.
 
 ## Tuning
 Sometimes the performance of the model is not satisfactory. There are two remedies that can be tried: get a better training set or tune some of the parameters the algorithm need. The relevant parameters are set in `/data/textpresso/json/mcc_train_template.json` and are:
 
 ### **_beta_**
-The algorithm includes an [L2 regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)). _beta_ is what's called lambda in other representation of this subject  and is the coefficient with which the square of the weights are multiplied and then added to the objective function. It's used to prevent overfitting. _beta_=0 can cause overfitting as the model is fit as good as can be. A large _beta_ causes underfitting and renders the model useless.
+The algorithm includes an [L2 regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)). _beta_ is what's called lambda in other representation of this subject  and is the coefficient with which the square of the weights are multiplied and then added to the objective function. It's used to prevent overfitting. _beta_=0 can cause overfitting as the model is fit as well as it can be. A large _beta_ causes underfitting and renders the model useless, i.e., the true positive rate and true negative rate should be around 50%.
 
 ### **_configuration_**
 The neural network consists an input layer of 200 neurons (as the document vectors are 200-dimensional) and an output layer containing two neurons (for the two classes 'positive' and 'negative'). In-between those two layers are hidden layers and the _configuration_ string describes their configuration. For example, a "100" would set one hidden layer with 100 neurons, connecting to the outputs of the 200 neurons of the input layer on the one side and then connecting to the inputs of the 2 neurons of the output layer. A "100 50" would set a layer of 100 neurons that are connected to the outputs of 200 neurons of the input layer one one side and to 50 neuron on the other side (the second hidden layer). The outputs of the second layer (50 neurons) are then automatically connected to the inputs of the 2 neurons of the output layer. And so on.
@@ -117,7 +117,7 @@ The algorithm stops training when either a maximal number of iterations is reach
 * Put the IDs of the papers to be classified into `<full path of your classifier directory>/predicting/new_papers`. The file should consists of unique identifiers and should uniquely (but possibly partially) match the corresponding entries in `/data/textpresso/corpus.doc.lbs`.
 
 ## Classifying
-* Run
+* In the container shell, run:
 >`/data/textpresso/scripts/mcc.predict.sh /data/textpresso`.
 
 ![Snapshot of MCC Predict Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Predict.png)
