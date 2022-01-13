@@ -112,8 +112,11 @@ The algorithm stops training when either a maximal number of iterations is reach
 
 # Classify New Papers
 ## Preparing the data
-* On the host system create a `predicting` directory:
+* On the host system create a `predicting` and `output` directory:
 > `mkdir -p <full path of your classifier directory>/predicting`
+> 
+> `mkdir -p <full path of your classifier directory>/output`
+
 * Put the IDs of the papers to be classified into `<full path of your classifier directory>/predicting/new_papers`. The file should consists of unique identifiers and should uniquely (but possibly partially) match the corresponding entries in `/data/textpresso/corpus.doc.lbs`.
 
 ## Classifying
@@ -122,7 +125,7 @@ The algorithm stops training when either a maximal number of iterations is reach
 
 ![Snapshot of MCC Predict Run](https://github.com/goldturtle/Dockerized-TPC/wiki/Predict.png)
 
-In each line the predictions are sorted according to probabilities. For example, the last line (WBPaper00060155) predicts the paper to be negative with a 100% probability. For this run, there is only one paper classified as positive, WBPaper00035486 with a probability of 99.9995%.
+In each line the predictions are sorted according to probabilities. For example, the last line (WBPaper00060155) predicts the paper to be negative with a 100% probability. For this run, there is only one paper classified as positive, WBPaper00035486 with a probability of 99.9995%. For each paper the probabilities of being identified as positive and negative are also stored in `/data/textpresso/output/positive` and `/data/textpresso/output/negative`, respectively.
 
 # What if I Don't Have a Negative Training Set?
 
