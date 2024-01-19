@@ -14,4 +14,7 @@ Then change into the classifier directory
 >  `docker load < tpnn.docker.image.tar.gz`
 >
 ## Populate the Text Directory
-Put plain text files in the directory
+Put plain text files of documents that are to be classified in the directory
+>
+> fulltext.text
+>
