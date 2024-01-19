@@ -23,7 +23,7 @@ The system allows for incremental classifications, i.e., you can add more files 
 * Start the Docker Image
 Run
 >
-> `./run_tpnn.sh <full path of classifier directory>
+> `./run_tpnn.sh <full path of classifier directory>`
 >
 This gets you into a bash shell within the Docker container.
 * Run the Classification
