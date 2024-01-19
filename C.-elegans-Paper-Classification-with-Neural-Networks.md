@@ -18,3 +18,5 @@ Put plain text files of documents that are to be classified in the directory
 >
 > fulltext.text
 >
+that is located in the classifier/ directory.
+The system allows for incremental classifications, i.e., you can add more files into the directory and run the classification again. The script compares files in the fulltext.text directory with the fulltext.span directory, and only new files are processed. 
