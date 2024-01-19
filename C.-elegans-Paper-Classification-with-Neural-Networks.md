@@ -1,11 +1,11 @@
 These instructions are based on an updated version of the Neural Network (NN) software.
 
 ## Deploy Working Directory
-* Change to the directory you want the classifier directory to be hosted in and unpack the tar file:
+Change to the directory you want the classifier directory to be hosted in and unpack the tar file:
 >
 > tar xvfz classifier.tgz
 >
-* Then change into the classifier directory
+Then change into the classifier directory
 >
 > cd classifier
 >
@@ -13,3 +13,5 @@ These instructions are based on an updated version of the Neural Network (NN) so
 >
 >  `docker load < tpnn.docker.image.tar.gz`
 >
+## Populate the Text Directory
+Put plain text files in the directory
