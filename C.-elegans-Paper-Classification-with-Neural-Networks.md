@@ -19,4 +19,19 @@ Put plain text files of documents that are to be classified in the directory
 > fulltext.text
 >
 that is located in the classifier/ directory.
-The system allows for incremental classifications, i.e., you can add more files into the directory and run the classification again. The script compares files in the fulltext.text directory with the fulltext.span directory, and only new files are processed. 
+The system allows for incremental classifications, i.e., you can add more files into the directory and run the classification again. The script compares files in the fulltext.text/ directory with the fulltext.span/ directory, and only new files are processed. If you want to run a classification from scratch, delete all files within the fulltext.span/ directory.
+* Start the Docker Image
+Run
+>
+> `./run_tpnn.sh <full path of classifier directory>
+>
+This gets you into a bash shell within the Docker container.
+* Run the Classification
+Change to the directory /data/textpresso/ with
+>
+> `cd /data/textpresso`
+>
+and then run
+>
+>
+>
