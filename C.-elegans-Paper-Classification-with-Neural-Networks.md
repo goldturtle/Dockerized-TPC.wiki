@@ -1,4 +1,4 @@
-These instructions are based on an updated version of the Neural Network (NN) software.
+These instructions are based on an updated version of the Neural Network software.
 
 ## Deploy Working Directory
 Change to the directory you want the classifier directory to be hosted in and unpack the tar file:
