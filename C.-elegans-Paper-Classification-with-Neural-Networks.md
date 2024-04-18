@@ -37,6 +37,8 @@ and then run
 >
 > `./classifyPapers.3.0.sh`
 >
+It runs inferences with models that are stored in /data/textpresso/models4production. Which of these models are used is specified in the ./classifyPapers.3.0.sh script.
+
 ## Results
 Results are stored in the two directories records/ and html/. Each run is identified by a directory within these directories, named after the date and time when the classification script was run (UTC time). The records/<DATE> directory contains lists for each class with a score ranging from 0 to 100, 100 strongly indicating that the paper belongs to the corresponding class, and 0 indicating that it does not. The html/<DATE> directory contains HTML files displaying the results in HTML format. The scores are mapped to a confidence level of NEG, LOW, MEDIUM and HIGH, and the papers are linked to a curation-specific site. The base URL may be modified in the ./classifyPapers.3.0.sh script. Note that the filenames provided in the fulltext.text/ directory are used as paper identifiers to form the corresponding links. This may have to be modified in the ./classifyPapers.3.0.sh script to accommodate particular requirements.
 
